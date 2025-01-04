@@ -1,0 +1,37 @@
+# Default and additional package index URLs
+--extra-index-url https://download.pytorch.org/whl/cpu
+--extra-index-url https://storage.openvinotoolkit.org/simple/wheels/nightly
+
+# Core libraries
+jupyterlab
+ipywidgets
+ipykernel>=5.0
+ipython>=7.16.3
+
+# AI/ML Frameworks and Utilities
+datasets
+accelerate
+gradio
+
+# Libraries with custom repositories
+llama-index
+faiss-cpu
+pymupdf
+langchain
+llama-index-readers-file
+llama-index-vector-stores-faiss
+llama-index-llms-langchain
+llama-index-llms-huggingface>=0.3.0,<0.3.4
+llama-index-embeddings-huggingface>=0.3.0
+huggingface_hub
+
+# Install from GitHub
+git+https://github.com/huggingface/optimum-intel.git
+git+https://github.com/openvinotoolkit/nncf.git
+
+# OpenVINO-related packages with specific constraints
+--pre openvino>=2024.2
+--pre openvino-tokenizers[transformers]>=2024.2
+llama-index-llms-openvino>=0.3.1
+llama-index-embeddings-openvino>=0.2.1
+llama-index-postprocessor-openvino-rerank>=0.2.0

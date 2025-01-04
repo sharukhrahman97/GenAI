@@ -1,0 +1,8 @@
+kb
+temp
+model
+.venv
+__pycache__
+.gradio
+model
+storage
